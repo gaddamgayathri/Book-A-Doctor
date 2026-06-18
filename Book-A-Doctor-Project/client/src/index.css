@@ -1,0 +1,117 @@
+@media (max-width: 768px) {
+  h1,
+  h2,
+  h3 {
+    font-size: 1.5rem;
+  }
+
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .card {
+    margin-bottom: 15px;
+  }
+  .min-vh-75 {
+  min-height: 75vh;
+}
+
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.btn {
+  border-radius: 10px;
+}
+
+  .table {
+    font-size: 14px;
+  }
+}
+.dashboard-card {
+  transition: all 0.3s ease;
+  border-radius: 15px;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card {
+  border-radius: 15px;
+}
+.min-vh-75 {
+  min-height: 75vh;
+}
+
+.card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+}
+.min-vh-75 {
+  min-height: 75vh;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 20px;
+}
+.card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.btn {
+  border-radius: 10px;
+}
+.table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.container {
+  padding-bottom: 30px;
+}
+body {
+  background-color: #f8f9fa;
+}
+
+.card {
+  border-radius: 16px;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.btn {
+  border-radius: 10px;
+}
